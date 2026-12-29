@@ -1,0 +1,12 @@
+id,nome,telefone,email,origem,data_entrada,vendedor,etapa,ultima_interacao
+1,Lia Aurora,10900000000,demo0@example.invalid,Site,08/01/2027,Ana,Reunião marcada,2027-01-10 09:00
+2,Rui Solar,10900000001,demo1@example.invalid,Site,11/01/27 7h30,Ana,Novo,
+3,Nina Mar,,demo2@example.invalid,Site,08/01/2027,Ana,Em negociação,2027-01-10 09:00
+4,Léo Lago,10900000003,demo3@example.invalid,Site,08/01/2027,Ana,Em contato,2027-01-10 09:00
+5,Eva Vale,,demo4@example.invalid,Site,11/01/27 7h55,Ana,Novo,
+6,Caio Lua,10900000005,demo5@example.invalid,Site,08/01/2027,Bruno,Novo,
+7,Bia Flor,,demo6@example.invalid,Site,08/01/2027,Carla,Novo,
+8,Ivo Céu,,demo7@example.invalid,Site,08/01/2027,Ana,Contato,2027-01-10 09:00
+9,Ivo Céu,,demo7@example.invalid,Site,08/01/2027,Carla,Novo,
+10,Luz Rosa,,demo9@example.invalid,Site,08/01/2027,,Novo,
+11,Teste Data,,demo10@example.invalid,Site,31/02/2027,Ana,Novo,

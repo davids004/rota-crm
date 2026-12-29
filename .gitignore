@@ -1,0 +1,11 @@
+*
+!.gitignore
+!/*.py
+!/*.md
+!/demo.csv
+!/style.css
+!/.python-version
+!/Abrir Demo.cmd
+!/Abrir Demo.command
+!.gitattributes
+!/requirements.txt
